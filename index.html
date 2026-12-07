@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jason Chan — Vermessung & Geoinformatik Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-name">JASON CHAN</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress" id="preloader-progress"></div>
+            </div>
+            <div class="preloader-percent" id="preloader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <div class="cube-container">
+                    <div class="cube">
+                        <div class="cube-face cube-front">J.C</div>
+                        <div class="cube-face cube-back">J.C</div>
+                        <div class="cube-face cube-right">J.C</div>
+                        <div class="cube-face cube-left">J.C</div>
+                        <div class="cube-face cube-top">J.C</div>
+                        <div class="cube-face cube-bottom">J.C</div>
+                    </div>
+                </div>
+            </a>
+            <div class="nav-menu-btn" id="menu-btn">
+                <div class="menu-line"></div>
+                <div class="menu-line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Menu Overlay -->
+    <div class="menu-overlay" id="menu-overlay">
+        <div class="menu-overlay-inner">
+            <div class="menu-links">
+                <a href="#hero" class="menu-link" data-index="01">Start</a>
+                <a href="#projekte" class="menu-link" data-index="02">Projekte</a>
+                <a href="#skills" class="menu-link" data-index="03">Skills</a>
+                <a href="#ueber-mich" class="menu-link" data-index="04">Über Mich</a>
+                <a href="#kontakt" class="menu-link" data-index="05">Kontakt</a>
+            </div>
+            <div class="menu-footer">
+                <div class="menu-footer-col">
+                    <span class="menu-label">Standort</span>
+                    <span>Kitzingen, DE</span>
+                </div>
+                <div class="menu-footer-col">
+                    <span class="menu-label">Social</span>
+                    <a href="https://www.instagram.com/_jason_chn/" target="_blank" rel="noopener noreferrer" class="menu-social-link">Instagram ↗</a>
+                </div>
+                <div class="menu-footer-col">
+                    <span class="menu-label">Kontakt</span>
+                    <a href="mailto:jason.chan@study.thws.de" class="menu-social-link">jason.chan@study.thws.de</a>
+                    <a href="tel:+4917648291034" class="menu-social-link">+49 176 4829 1034</a>
+                </div>
+                <div class="menu-footer-col">
+                    <span class="menu-label">Rechtliches</span>
+                    <a href="html/impressum.html" class="menu-social-link">Impressum</a>
+                    <a href="html/datenschutz.html" class="menu-social-link">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="section hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-top">
+                <div class="hero-label reveal-up">Vermessung & Geoinformatik (B.Eng.) — THWS · 3. Semester</div>
+            </div>
+            <h1 class="hero-heading">
+                <span class="hero-line reveal-up"><span class="hero-line-inner">Präzision</span></span>
+                <span class="hero-line reveal-up"><span class="hero-line-inner">im Feld,</span></span>
+                <span class="hero-line reveal-up"><span class="hero-line-inner">CAD & Code<span class="accent-dot">.</span></span></span>
+            </h1>
+            <div class="hero-bottom">
+                <div class="hero-scroll reveal-up">
+                    <div class="scroll-line"></div>
+                    <span>Scroll</span>
+                </div>
+                <div class="hero-location reveal-up">
+                    <span>Kitzingen / Würzburg, Deutschland</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Teaser -->
+    <section class="section about-teaser">
+        <div class="about-teaser-inner about-teaser-dashboard">
+            <div class="about-teaser-text">
+                <span class="section-label reveal-up">01 — Profil & Fokus</span>
+                <p class="large-text reveal-up">
+                    Vom tachymetrischen Aufmaß im Gelände über normgerechte CAD-Bestandspläne
+                    und GIS-Datenbanken bis zur Python-Automatisierung geodätischer Berechnungen.
+                </p>
+                <div class="about-teaser-cta reveal-up">
+                    <a href="#ueber-mich" class="text-link">Mehr über mich →</a>
+                </div>
+            </div>
+            <div class="teaser-profile-card reveal-up">
+                <div class="profile-row">
+                    <span class="profile-key">Studiengang</span>
+                    <span class="profile-val">B.Eng. Vermessung & Geoinformatik</span>
+                </div>
+                <div class="profile-row">
+                    <span class="profile-key">Hochschule</span>
+                    <span class="profile-val">THWS Würzburg-Schweinfurt</span>
+                </div>
+                <div class="profile-row">
+                    <span class="profile-key">Aktueller Stand</span>
+                    <span class="profile-val">3. Fachsemester</span>
+                </div>
+                <div class="profile-row">
+                    <span class="profile-key">Fokus</span>
+                    <span class="profile-val">Messtechnik, CAD, GIS & Python</span>
+                </div>
+                <div class="profile-row">
+                    <span class="profile-key">Portfolio-Ziel</span>
+                    <span class="profile-val">Bewerbungsportfolio & Studienabgabe</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projekte">
+        <div class="section-header">
+            <span class="section-label reveal-up">02 — Praktische Arbeiten & Werkzeuge</span>
+            <h2 class="section-title reveal-up">Projekte</h2>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 01: Bürogrundriss -->
+            <div class="project-card reveal-up" data-cursor-text="PDF öffnen" data-open-pdf="assets/Bürogrundriss.pdf" data-pdf-title="CAD-Konstruktion — Bürogrundriss">
+                <div class="project-img-wrapper">
+                    <div class="project-img" style="background: linear-gradient(135deg, #12161f 0%, #1c2433 50%, #0f141d 100%);">
+                        <div class="project-img-overlay">
+                            <span class="project-view">PDF-Plan ansehen ↗</span>
+                        </div>
+                        <div class="project-placeholder-visual">
+                            <svg viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="20" y="18" width="200" height="104" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+                                <line x1="95" y1="18" x2="95" y2="122" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+                                <line x1="95" y1="70" x2="220" y2="70" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+                                <line x1="20" y1="84" x2="95" y2="84" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+                                <!-- Door arcs -->
+                                <path d="M95 45 A14 14 0 0 1 109 59" fill="none" stroke="#c8ff00" stroke-opacity="0.7" stroke-width="1"/>
+                                <line x1="95" y1="45" x2="95" y2="59" stroke="#c8ff00" stroke-opacity="0.7" stroke-width="1"/>
+                                <path d="M55 84 A12 12 0 0 0 67 96" fill="none" stroke="#c8ff00" stroke-opacity="0.7" stroke-width="1"/>
+                                <!-- Furniture / Desks -->
+                                <rect x="32" y="30" width="28" height="14" rx="1" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="0.8"/>
+                                <rect x="115" y="30" width="42" height="16" rx="1" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="0.8"/>
+                                <rect x="172" y="30" width="32" height="24" rx="1" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" stroke-width="0.8"/>
+                                <rect x="120" y="84" width="76" height="24" rx="2" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)" stroke-width="0.8"/>
+                                <!-- Dimension lines -->
+                                <line x1="20" y1="10" x2="220" y2="10" stroke="rgba(200,255,0,0.45)" stroke-width="0.8"/>
+                                <line x1="20" y1="7" x2="20" y2="13" stroke="rgba(200,255,0,0.45)" stroke-width="0.8"/>
+                                <line x1="220" y1="7" x2="220" y2="13" stroke="rgba(200,255,0,0.45)" stroke-width="0.8"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-number">01</span>
+                        <span class="project-tags">CAD · Technische Zeichnung · Architekturvermessung</span>
+                    </div>
+                    <h3 class="project-title">CAD-Konstruktion — Bürogrundriss</h3>
+                    <p class="project-desc">
+                        Selbstständig konstruierter, maßstabsgetreuer Grundriss eines Bürokomplexes mit Raumaufteilung,
+                        Bemaßung, Schraffuren und normgerechter Layer-Struktur für Wände, Türen, Fenster und Möblierung.
+                    </p>
+                    <div class="project-actions">
+                        <button type="button" class="project-action-btn project-action-primary" data-open-pdf="assets/Bürogrundriss.pdf" data-pdf-title="CAD-Konstruktion — Bürogrundriss">
+                            PDF-Plan ansehen ↗
+                        </button>
+                        <a href="assets/Bürogrundriss.pdf" download class="project-action-btn" data-stop-card>
+                            PDF herunterladen ↓
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 02: Trigonometrische Höhenbestimmung -->
+            <div class="project-card reveal-up" data-cursor-text="Rechner öffnen" data-open-calc="calculator">
+                <div class="project-img-wrapper">
+                    <div class="project-img" style="background: linear-gradient(135deg, #161219 0%, #241914 50%, #111111 100%);">
+                        <div class="project-img-overlay">
+                            <span class="project-view">Rechner & Code öffnen ↗</span>
+                        </div>
+                        <div class="project-placeholder-visual">
+                            <svg viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Ground / Earth curvature -->
+                                <path d="M18 118 Q120 104 222 118" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                                <!-- Total station & prism -->
+                                <line x1="45" y1="114" x2="45" y2="86" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+                                <circle cx="45" cy="83" r="4" fill="#c8ff00"/>
+                                <line x1="195" y1="114" x2="195" y2="48" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+                                <polygon points="195,41 190,48 200,48" fill="rgba(255,255,255,0.6)"/>
+                                <!-- Slope distance S -->
+                                <line x1="45" y1="83" x2="195" y2="45" stroke="#c8ff00" stroke-width="1.4" stroke-dasharray="4 3"/>
+                                <!-- Horizontal reference & zenith angle z -->
+                                <line x1="45" y1="83" x2="195" y2="83" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+                                <line x1="45" y1="83" x2="45" y2="30" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+                                <path d="M45 55 A28 28 0 0 1 71 76" fill="none" stroke="#c8ff00" stroke-opacity="0.85" stroke-width="1.2"/>
+                                <!-- Delta h indicator -->
+                                <line x1="205" y1="83" x2="205" y2="45" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+                                <text x="112" y="54" fill="rgba(255,255,255,0.65)" font-size="10" font-family="monospace">S · cos(z)</text>
+                                <text x="58" y="48" fill="#c8ff00" font-size="10" font-family="monospace">z [gon]</text>
+                                <text x="210" y="67" fill="rgba(255,255,255,0.75)" font-size="10" font-family="monospace">Δh</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-number">02</span>
+                        <span class="project-tags">Python · Vermessungstechnische Berechnungen · Automatisierung</span>
+                    </div>
+                    <h3 class="project-title">Trigonometrische Höhenbestimmung</h3>
+                    <p class="project-desc">
+                        Eigenentwickeltes Python-Tool zur Berechnung von Höhenunterschieden aus Schrägstrecken und Zenitwinkeln
+                        (einseitig &amp; gegenseitig) — inklusive Instrumenten-/Zielhöhe, Erdkrümmung und Refraktion.
+                    </p>
+                    <div class="project-actions">
+                        <button type="button" class="project-action-btn project-action-primary" data-open-calc="calculator">
+                            Live-Rechner starten ↗
+                        </button>
+                        <button type="button" class="project-action-btn" data-open-calc="code">
+                            Python-Code ansehen
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 03: Ringpark Bestandsplan -->
+            <div class="project-card reveal-up" data-cursor-text="Plan öffnen" data-open-pdf="assets/ringpark-bestand.pdf" data-pdf-title="Bestandsaufnahme des Ringparks in CAD">
+                <div class="project-img-wrapper">
+                    <div class="project-img" style="background: linear-gradient(135deg, #0f1915 0%, #182b23 50%, #0d1311 100%);">
+                        <div class="project-img-overlay">
+                            <span class="project-view">Bestandsplan öffnen ↗</span>
+                        </div>
+                        <div class="project-placeholder-visual">
+                            <svg viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Contour lines -->
+                                <path d="M15 35 Q85 20 140 45 T225 32" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                                <path d="M15 58 Q90 42 150 68 T225 56" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                                <path d="M15 106 Q95 92 155 112 T225 102" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                                <!-- Pathways -->
+                                <path d="M22 120 C75 95, 130 88, 220 42" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3.5" stroke-linecap="round"/>
+                                <path d="M22 120 C75 95, 130 88, 220 42" fill="none" stroke="#182b23" stroke-width="1.5" stroke-linecap="round"/>
+                                <!-- Trees & survey points -->
+                                <circle cx="65" cy="48" r="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                                <circle cx="65" cy="48" r="2" fill="#c8ff00"/>
+                                <circle cx="135" cy="36" r="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                                <circle cx="135" cy="36" r="2" fill="#c8ff00"/>
+                                <circle cx="172" cy="96" r="9" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+                                <circle cx="172" cy="96" r="2" fill="#c8ff00"/>
+                                <!-- Survey polygon -->
+                                <polyline points="42,90 112,68 188,62" fill="none" stroke="#c8ff00" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="3 3"/>
+                                <polygon points="42,86 38,93 46,93" fill="#c8ff00"/>
+                                <polygon points="112,64 108,71 116,71" fill="#c8ff00"/>
+                                <polygon points="188,58 184,65 192,65" fill="#c8ff00"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-number">03</span>
+                        <span class="project-tags">CAD · Feldvermessung · Bestandsplan · THWS</span>
+                    </div>
+                    <h3 class="project-title">Bestandsaufnahme des Ringparks in CAD</h3>
+                    <p class="project-desc">
+                        Tachymetrische Bestandsaufnahme eines Teilbereichs des Würzburger Ringparks — von der Punkt- und
+                        Liniencodierung im Gelände bis zum topografischen Bestandsplan mit Signaturen und Höhenpunkten.
+                    </p>
+                    <div class="project-actions">
+                        <button type="button" class="project-action-btn project-action-primary" data-open-pdf="assets/ringpark-bestand.pdf" data-pdf-title="Bestandsaufnahme des Ringparks in CAD">
+                            Bestandsplan öffnen ↗
+                        </button>
+                        <a href="assets/ringpark-bestand.pdf" download class="project-action-btn" data-stop-card>
+                            PDF herunterladen ↓
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="section-header">
+            <span class="section-label reveal-up">03 — THWS Modulhandbuch (1.–3. Semester)</span>
+            <h2 class="section-title reveal-up">Skills &amp; Module</h2>
+        </div>
+
+        <div class="skills-filters reveal-up" role="tablist" aria-label="Skill-Kategorien filtern">
+            <button type="button" class="skill-filter-btn active" data-filter="all">Alle Kompetenzen</button>
+            <button type="button" class="skill-filter-btn" data-filter="geodaesie">Geodäsie &amp; Vermessungstechnik</button>
+            <button type="button" class="skill-filter-btn" data-filter="cad-gis">CAD, GIS &amp; Fernerkundung</button>
+            <button type="button" class="skill-filter-btn" data-filter="programmierung">Programmierung &amp; Grundlagen</button>
+        </div>
+
+        <div class="skills-grid skills-grid-3">
+            <!-- Geodäsie & Vermessungstechnik -->
+            <div class="skill-item reveal-up" data-category="geodaesie">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="24" cy="18" r="2.5" fill="currentColor"/>
+                            <path d="M24 26v14M14 40l10-14 10 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">1. &amp; 3. Sem.</span>
+                </div>
+                <h3 class="skill-name">Vermessungskunde &amp; Angewandte Vermessung</h3>
+                <p class="skill-desc">Lage- und Höhenmessungen im Orthogonal- und Polarverfahren, Polygonzüge, digitales Präzisionsnivellement sowie trigonometrische Höhenübertragung mit scannenden Videotachymetern.</p>
+                <div class="skill-module-tag">Vermessungskunde · Angewandte Vermessung</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up" data-category="geodaesie">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="10" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 38h16M24 30v8M16 20h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="20" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">2. Sem.</span>
+                </div>
+                <h3 class="skill-name">Geodätische Mess- &amp; Auswertetechniken</h3>
+                <p class="skill-desc">Bedienung elektronischer Tachymeter (Leica &amp; Trimble), Bestimmung von Instrumentenfehlern und Additionskonstanten, freie Stationierung, polare 3D-Bestandsaufnahme mit Punkt-/Liniencodierung und DGM.</p>
+                <div class="skill-module-tag">Mess- &amp; Auswertetechniken · Cremer CaPlan</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 88%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up" data-category="geodaesie">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 36L20 12l10 14 10-16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="20" cy="12" r="2.5" fill="currentColor"/>
+                            <circle cx="30" cy="26" r="2.5" fill="currentColor"/>
+                            <circle cx="40" cy="10" r="2.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">1. &amp; 3. Sem.</span>
+                </div>
+                <h3 class="skill-name">Berechnungen &amp; Ausgleichungsrechnung</h3>
+                <p class="skill-desc">Koordinatentransformationen, Polygonzug- und Trassierungsberechnungen sowie Ausgleichung überbestimmter geodätischer Netze nach der Methode der kleinsten Quadrate inkl. Genauigkeits- und Zuverlässigkeitsanalyse.</p>
+                <div class="skill-module-tag">Vermessungst. Berechnungen · Ausgleichungsrechnung</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 85%"></div>
+                </div>
+            </div>
+
+            <!-- CAD, GIS & Fernerkundung -->
+            <div class="skill-item reveal-up" data-category="cad-gis">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="32" height="32" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 22h18v18M26 22l14-14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="26" cy="22" r="2.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">1. &amp; 2. Sem.</span>
+                </div>
+                <h3 class="skill-name">CAD-Planung (AutoCAD &amp; Civil 3D)</h3>
+                <p class="skill-desc">Erstellung normgerechter 2D-Grundrisse, Bebauungs- und Bestandspläne mit professioneller Layerstruktur, Bemaßung, Elementkanten, Parzellen, Vermessungsdatenbanken und Höhenlinienplänen.</p>
+                <div class="skill-module-tag">Vermessungsübungen &amp; CAD I &amp; II</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up" data-category="cad-gis">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="24" cy="14" rx="14" ry="5" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M10 14v20c0 2.76 6.27 5 14 5s14-2.24 14-5V14" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M10 24c0 2.76 6.27 5 14 5s14-2.24 14-5" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">3. Sem.</span>
+                </div>
+                <h3 class="skill-name">GIS &amp; Datenbanken</h3>
+                <p class="skill-desc">Integration und Analyse von Geobasisdaten in Geoinformationssystemen, Kartenlayout, relationaler Datenbankentwurf (ER-Modellierung), SQL-Abfragen sowie räumliche Datenbankerweiterungen (PostGIS).</p>
+                <div class="skill-module-tag">GIS &amp; Datenbanken · GIS-Anwendungen</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up" data-category="cad-gis">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="14" width="36" height="22" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="24" cy="25" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M18 14l2-4h8l2 4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">3. Sem.</span>
+                </div>
+                <h3 class="skill-name">Photogrammetrie &amp; Fernerkundung</h3>
+                <p class="skill-desc">Nahbereichsphotogrammetrie, mathematische Modellierung und Kalibrierung von Kameras, Orientierungsverfahren, elektromagnetische Strahlungsprinzipien sowie Sensoren und Klassifikation von Fernerkundungsdaten.</p>
+                <div class="skill-module-tag">Photogrammetrie &amp; Fernerkundung</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 78%"></div>
+                </div>
+            </div>
+
+            <!-- Programmierung & Grundlagenwissenschaften -->
+            <div class="skill-item reveal-up" data-category="programmierung">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="32" height="24" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 36h16M24 32v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M18 18l-4 4 4 4M30 18l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">2. &amp; 3. Sem.</span>
+                </div>
+                <h3 class="skill-name">Python, Informatik &amp; Webprogrammierung</h3>
+                <p class="skill-desc">Objektorientierte Softwareentwicklung in Python (Klassen, Datenstrukturen, GUI-Programmierung, Vektorvisualisierung) zur Automatisierung geodätischer Rechengänge sowie HTML, CSS &amp; JavaScript.</p>
+                <div class="skill-module-tag">OOP · Angewandte Informatik</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 84%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up" data-category="programmierung">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/>
+                            <ellipse cx="24" cy="24" rx="16" ry="6" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M24 8v32" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">1. &amp; 2. Sem.</span>
+                </div>
+                <h3 class="skill-name">Mathematik I &amp; II sowie Physik</h3>
+                <p class="skill-desc">Sphärische Trigonometrie, Analysis, Lineare Algebra &amp; Matrizenrechnung, Fehlerlehre und Varianzfortpflanzung (Fehlerellipsen) sowie geometrische Optik, Wellenlehre und Messtechnik.</p>
+                <div class="skill-module-tag">Mathematik I &amp; II · Physik</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 82%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up" data-category="programmierung">
+                <div class="skill-top-row">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 12h28v24H10z" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M10 22h16M26 12v24M18 22v14" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="skill-sem">2. Sem.</span>
+                </div>
+                <h3 class="skill-name">Landmanagement I &amp; Schlüsselqualifikationen</h3>
+                <p class="skill-desc">Liegenschaftskataster (ALKIS), Boden- und Grundbuchrecht, städtebauliche Bauleitplanung (FNP, Bebauungsplan, BauGB), Flurbereinigung sowie strukturiertes Projektmanagement und Fachenglisch.</p>
+                <div class="skill-module-tag">Landmanagement I · Projektmanagement</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 78%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tools-marquee reveal-up">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="tool-tag">AutoCAD</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Autodesk Civil 3D</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Cremer CaPlan</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Leica &amp; Trimble</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Python</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">GIS &amp; SQL</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Ausgleichungsrechnung</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">HTML / CSS / JS</span>
+                    <span class="tool-separator">◆</span>
+                </div>
+                <div class="marquee-content" aria-hidden="true">
+                    <span class="tool-tag">AutoCAD</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Autodesk Civil 3D</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Cremer CaPlan</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Leica &amp; Trimble</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Python</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">GIS &amp; SQL</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Ausgleichungsrechnung</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">HTML / CSS / JS</span>
+                    <span class="tool-separator">◆</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="ueber-mich">
+        <div class="section-header">
+            <span class="section-label reveal-up">04 — Über Mich</span>
+            <h2 class="section-title reveal-up">Jason Chan</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-left">
+                <div class="about-img about-img-compact reveal-up">
+                    <div class="img-wrapper">
+                        <img src="img/Bild Jason (2).jpg" alt="Jason Chan Portrait">
+                    </div>
+                </div>
+                <div class="about-facts reveal-up">
+                    <div class="fact">
+                        <span class="fact-label">Studiengang</span>
+                        <span class="fact-value">B.Eng. Vermessung &amp; Geoinformatik</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-label">Hochschule</span>
+                        <span class="fact-value">THWS Würzburg-Schweinfurt</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-label">Aktueller Stand</span>
+                        <span class="fact-value">3. Semester</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-label">Standort</span>
+                        <span class="fact-value">97318 Kitzingen</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-label">Fokus</span>
+                        <span class="fact-value">Messtechnik, CAD, GIS &amp; Python</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right">
+                <div class="about-text reveal-up">
+                    <p>
+                        Ich bin Jason — Student im 3. Semester des Bachelorstudiengangs Vermessung und Geoinformatik
+                        (B.Eng.) an der Technischen Hochschule Würzburg-Schweinfurt (THWS). Mich fasziniert die
+                        Verbindung aus exakter Messtechnik draußen im Feld und strukturierter digitaler Weiterverarbeitung
+                        am Rechner.
+                    </p>
+                    <p>
+                        Ob klassische Tachymetrie, präzises Nivellement, die Ausarbeitung normgerechter Bestandspläne in
+                        AutoCAD und Civil 3D oder die Analyse räumlicher Daten in GIS und Datenbanken — mir ist wichtig,
+                        den gesamten geodätischen Workflow von der Aufnahme bis zum fertigen Plan sauber abzubilden.
+                    </p>
+                    <p>
+                        Ergänzend dazu automatisiere ich wiederkehrende vermessungstechnische Berechnungen mit Python
+                        und verbinde so klassische Geodäsie mit moderner Informatik. Dieses Portfolio dient als
+                        Studienabgabe und Bewerbungsübersicht für praxisnahe Projekte und kommende Praxisphasen.
+                    </p>
+                </div>
+                <div class="about-cta reveal-up">
+                    <a href="#kontakt" class="btn-primary">
+                        <span class="btn-text">Kontakt aufnehmen</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="kontakt">
+        <div class="contact-inner">
+            <div class="contact-heading">
+                <span class="section-label reveal-up">05 — Schreib mir</span>
+                <h2 class="contact-title reveal-up">Lass uns<br>zusammen&shy;arbeiten<span class="accent-dot">.</span></h2>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper reveal-up">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Dein Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">E-Mail</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="deine@email.de" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Nachricht</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Was hast du vor?" rows="5" required></textarea>
+                        </div>
+                        <div class="form-checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" class="form-checkbox" required>
+                            <label for="privacy" class="form-checkbox-label">
+                                Ich habe die <a href="html/datenschutz.html" class="form-link">Datenschutzerklärung</a> zur Kenntnis genommen und stimme der Verarbeitung meiner Angaben zur Bearbeitung meiner Anfrage zu.
+                            </label>
+                        </div>
+                        <button type="submit" class="btn-primary btn-submit">
+                            <span class="btn-text">Nachricht senden</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info reveal-up">
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">E-Mail</span>
+                        <a href="mailto:jason.chan@study.thws.de" class="contact-info-value">jason.chan@study.thws.de</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">Telefon</span>
+                        <a href="tel:+4917648291034" class="contact-info-value">+49 176 4829 1034</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">Standort</span>
+                        <span class="contact-info-value">Kitzingen, Deutschland</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">Social</span>
+                        <a href="https://www.instagram.com/_jason_chn/" target="_blank" rel="noopener noreferrer" class="contact-info-value">Instagram ↗</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">Rechtliches</span>
+                        <div class="contact-legal-links">
+                            <a href="html/impressum.html" class="contact-legal-link">Impressum ↗</a>
+                            <a href="html/datenschutz.html" class="contact-legal-link">Datenschutz ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <div class="cube-container cube-container-sm">
+                        <div class="cube">
+                            <div class="cube-face cube-front">J.C</div>
+                            <div class="cube-face cube-back">J.C</div>
+                            <div class="cube-face cube-right">J.C</div>
+                            <div class="cube-face cube-left">J.C</div>
+                            <div class="cube-face cube-top">J.C</div>
+                            <div class="cube-face cube-bottom">J.C</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Start</a>
+                    <a href="#projekte">Projekte</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#ueber-mich">Über Mich</a>
+                    <a href="#kontakt">Kontakt</a>
+                    <a href="html/impressum.html">Impressum</a>
+                    <a href="html/datenschutz.html">Datenschutz</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Jason Chan. Alle Rechte vorbehalten.</span>
+                <span>Vermessung, Geoinformatik &amp; Code — THWS</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PDF Viewer Modal -->
+    <div class="modal-overlay" id="pdf-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title">
+        <div class="modal-dialog modal-dialog-pdf">
+            <div class="modal-header">
+                <div>
+                    <span class="modal-eyebrow">CAD-Plan Vorschau</span>
+                    <h3 class="modal-title" id="pdf-modal-title">PDF-Ansicht</h3>
+                </div>
+                <div class="modal-header-actions">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="project-action-btn" id="pdf-new-tab">In neuem Tab ↗</a>
+                    <a href="#" download class="project-action-btn project-action-primary" id="pdf-download">Download ↓</a>
+                    <button type="button" class="modal-close" data-close-modal aria-label="Modal schließen">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body modal-body-pdf">
+                <iframe id="pdf-frame" title="PDF Plan Vorschau" src="about:blank"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trigonometric Height Calculator & Python Source Modal -->
+    <div class="modal-overlay" id="calc-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="calc-modal-title">
+        <div class="modal-dialog modal-dialog-calc">
+            <div class="modal-header">
+                <div>
+                    <span class="modal-eyebrow">Angewandte Vermessung · Python-Portierung</span>
+                    <h3 class="modal-title" id="calc-modal-title">Trigonometrische Höhenbestimmung</h3>
+                </div>
+                <div class="modal-header-actions">
+                    <a href="assets/trig_hoehenbestimmung.py" download class="project-action-btn" id="py-download">trig_hoehenbestimmung.py ↓</a>
+                    <button type="button" class="modal-close" data-close-modal aria-label="Modal schließen">&times;</button>
+                </div>
+            </div>
+
+            <div class="modal-tabs" role="tablist">
+                <button type="button" class="modal-tab-btn active" data-calc-tab-btn="calculator" role="tab" aria-selected="true">Live-Höhenrechner</button>
+                <button type="button" class="modal-tab-btn" data-calc-tab-btn="code" role="tab" aria-selected="false">Python-Quellcode</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Tab 1: Live Calculator -->
+                <div class="calc-tab-panel active" id="panel-calculator">
+                    <div class="calc-formula-bar">
+                        <span>Geodätische Formel:</span>
+                        <code>Δh = S · cos(z) + i − t + ((1 − k) / (2R)) · (S · sin(z))²</code>
+                    </div>
+
+                    <div class="calc-layout">
+                        <form class="calc-form" id="trig-calc-form">
+                            <div class="calc-input-grid">
+                                <div class="form-group">
+                                    <label for="calc-s" class="form-label">Schrägstrecke S [m]</label>
+                                    <input type="text" id="calc-s" class="form-input calc-input" value="290.916" inputmode="decimal" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-z" class="form-label">Zenitwinkel z [gon]</label>
+                                    <input type="text" id="calc-z" class="form-input calc-input" value="79.53848" inputmode="decimal" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-i" class="form-label">Instrumentenhöhe i [m]</label>
+                                    <input type="text" id="calc-i" class="form-input calc-input" value="1.520" inputmode="decimal" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-t" class="form-label">Zielhöhe t [m]</label>
+                                    <input type="text" id="calc-t" class="form-input calc-input" value="1.520" inputmode="decimal" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-ha" class="form-label">Standpunkthöhe H<sub>A</sub> [m] (optional)</label>
+                                    <input type="text" id="calc-ha" class="form-input calc-input" value="200.000" inputmode="decimal">
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-k" class="form-label">Refraktionskoeffizient k</label>
+                                    <input type="text" id="calc-k" class="form-input calc-input" value="0.13" inputmode="decimal">
+                                </div>
+                            </div>
+
+                            <div class="form-checkbox-group calc-checkbox-row">
+                                <input type="checkbox" id="calc-curvature" class="form-checkbox" checked>
+                                <label for="calc-curvature" class="form-checkbox-label">
+                                    Erdkrümmung &amp; Refraktion berücksichtigen (R = 6.371.000 m)
+                                </label>
+                            </div>
+
+                            <div class="calc-btn-row">
+                                <button type="submit" class="btn-primary calc-submit-btn">
+                                    <span class="btn-text">Berechnen</span>
+                                    <span class="btn-arrow">→</span>
+                                </button>
+                                <button type="button" class="project-action-btn" id="calc-reset-btn">Beispielwerte laden</button>
+                            </div>
+                        </form>
+
+                        <div class="calc-result-box" id="calc-result-box">
+                            <span class="calc-result-eyebrow">Berechnungsergebnis</span>
+                            <div class="calc-main-results">
+                                <div class="calc-metric">
+                                    <span class="calc-metric-label">Höhenunterschied Δh</span>
+                                    <span class="calc-metric-value" id="res-dh">—</span>
+                                </div>
+                                <div class="calc-metric">
+                                    <span class="calc-metric-label">Zielpunkthöhe H<sub>B</sub></span>
+                                    <span class="calc-metric-value" id="res-hb">—</span>
+                                </div>
+                            </div>
+                            <div class="calc-breakdown">
+                                <div class="calc-breakdown-row">
+                                    <span>Horizontaldistanz d<sub>hor</sub> = S · sin(z)</span>
+                                    <strong id="res-dhor">—</strong>
+                                </div>
+                                <div class="calc-breakdown-row">
+                                    <span>Geometrischer Anteil S · cos(z)</span>
+                                    <strong id="res-scos">—</strong>
+                                </div>
+                                <div class="calc-breakdown-row">
+                                    <span>Instrumenten-/Zielhöhe (i − t)</span>
+                                    <strong id="res-it">—</strong>
+                                </div>
+                                <div class="calc-breakdown-row">
+                                    <span>Erdkrümmung &amp; Refraktion (k<sub>E</sub> − k<sub>R</sub>)</span>
+                                    <strong id="res-kr">—</strong>
+                                </div>
+                            </div>
+                            <p class="calc-hint" id="res-hint"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Python Code Viewer -->
+                <div class="calc-tab-panel" id="panel-code">
+                    <div class="code-toolbar">
+                        <span class="code-filename">assets/trig_hoehenbestimmung.py</span>
+                        <div class="code-toolbar-actions">
+                            <button type="button" class="project-action-btn" id="copy-code-btn">Code kopieren</button>
+                            <a href="assets/trig_hoehenbestimmung.py" download class="project-action-btn project-action-primary">Herunterladen ↓</a>
+                        </div>
+                    </div>
+                    <pre class="code-viewer"><code id="python-code-output"></code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jason Chan — Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-name">JASON CHAN</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress" id="preloader-progress"></div>
+            </div>
+            <div class="preloader-percent" id="preloader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <div class="cube-container">
+                    <div class="cube">
+                        <div class="cube-face cube-front">J.C</div>
+                        <div class="cube-face cube-back">J.C</div>
+                        <div class="cube-face cube-right">J.C</div>
+                        <div class="cube-face cube-left">J.C</div>
+                        <div class="cube-face cube-top">J.C</div>
+                        <div class="cube-face cube-bottom">J.C</div>
+                    </div>
+                </div>
+            </a>
+            <div class="nav-menu-btn" id="menu-btn">
+                <div class="menu-line"></div>
+                <div class="menu-line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Menu Overlay -->
+    <div class="menu-overlay" id="menu-overlay">
+        <div class="menu-overlay-inner">
+            <div class="menu-links">
+                <a href="#hero" class="menu-link" data-index="01">Start</a>
+                <a href="#projekte" class="menu-link" data-index="02">Projekte</a>
+                <a href="#skills" class="menu-link" data-index="03">Skills</a>
+                <a href="#ueber-mich" class="menu-link" data-index="04">Über Mich</a>
+                <a href="#kontakt" class="menu-link" data-index="05">Kontakt</a>
+            </div>
+            <div class="menu-footer">
+                <div class="menu-footer-col">
+                    <span class="menu-label">Standort</span>
+                    <span>Kitzingen, DE</span>
+                </div>
+                <div class="menu-footer-col">
+                    <span class="menu-label">Social</span>
+                    <a href="https://instagram.com" target="_blank" class="menu-social-link">Instagram ↗</a>
+                </div>
+                <div class="menu-footer-col">
+                    <span class="menu-label">Mail</span>
+                    <a href="mailto:jason.chan@gmail.com" class="menu-social-link">jason.chan@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="section hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-top">
+                <div class="hero-label reveal-up">Student — THWS / BVG</div>
+            </div>
+            <h1 class="hero-heading">
+                <span class="hero-line reveal-up"><span class="hero-line-inner">Ich gestalte</span></span>
+                <span class="hero-line reveal-up"><span class="hero-line-inner">digitale</span></span>
+                <span class="hero-line reveal-up"><span class="hero-line-inner">Erlebnisse<span
+                            class="accent-dot">.</span></span></span>
+            </h1>
+            <div class="hero-bottom">
+                <div class="hero-scroll reveal-up">
+                    <div class="scroll-line"></div>
+                    <span>Scroll</span>
+                </div>
+                <div class="hero-location reveal-up">
+                    <span>Kitzingen, Deutschland</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Teaser -->
+    <section class="section about-teaser">
+        <div class="about-teaser-inner">
+            <div class="about-teaser-img reveal-up">
+                <div class="img-wrapper">
+                    <img src="../img/Bild Jason (2).jpg" alt="Jason Chan">
+                </div>
+            </div>
+            <div class="about-teaser-text">
+                <p class="large-text reveal-up">
+                    Kreativität trifft auf Code — ich bringe beides zusammen,
+                    um Ideen in visuelle Erlebnisse zu verwandeln, die im
+                    Gedächtnis bleiben.
+                </p>
+                <div class="about-teaser-cta reveal-up">
+                    <a href="#ueber-mich" class="text-link">Mehr erfahren →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projekte">
+        <div class="section-header">
+            <span class="section-label reveal-up">02 — Ausgewählte Arbeiten</span>
+            <h2 class="section-title reveal-up">Projekte</h2>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card reveal-up" data-cursor-text="Ansehen">
+                <div class="project-img-wrapper">
+                    <div class="project-img"
+                        style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+                        <div class="project-img-overlay">
+                            <span class="project-view">Ansehen ↗</span>
+                        </div>
+                        <div class="project-placeholder-visual">
+                            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="20" y="20" width="160" height="80" rx="4" fill="none"
+                                    stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                                <line x1="20" y1="40" x2="180" y2="40" stroke="rgba(255,255,255,0.1)"
+                                    stroke-width="1" />
+                                <rect x="30" y="50" width="40" height="40" rx="2" fill="rgba(255,255,255,0.05)" />
+                                <rect x="80" y="50" width="90" height="8" rx="2" fill="rgba(255,255,255,0.08)" />
+                                <rect x="80" y="65" width="60" height="6" rx="2" fill="rgba(255,255,255,0.05)" />
+                                <rect x="80" y="78" width="70" height="6" rx="2" fill="rgba(255,255,255,0.05)" />
+                                <circle cx="40" cy="30" r="5" fill="rgba(255,100,100,0.3)" />
+                                <circle cx="55" cy="30" r="5" fill="rgba(255,200,100,0.3)" />
+                                <circle cx="70" cy="30" r="5" fill="rgba(100,255,100,0.3)" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-number">01</span>
+                        <span class="project-tags">JavaScript · HTML/CSS · UI Design</span>
+                    </div>
+                    <h3 class="project-title">VibeBoard — Interaktives Dashboard</h3>
+                    <p class="project-desc">Ein responsives Web-Dashboard zur Visualisierung von Social-Media-Analytics.
+                        Echtzeit-Daten, moderne UI und intuitive Bedienung.</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card reveal-up" data-cursor-text="Ansehen">
+                <div class="project-img-wrapper">
+                    <div class="project-img" style="background: linear-gradient(135deg, #2d1b69 0%, #11998e 100%);">
+                        <div class="project-img-overlay">
+                            <span class="project-view">Ansehen ↗</span>
+                        </div>
+                        <div class="project-placeholder-visual">
+                            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="100" cy="60" r="35" fill="none" stroke="rgba(255,255,255,0.12)"
+                                    stroke-width="1" />
+                                <circle cx="100" cy="60" r="25" fill="none" stroke="rgba(255,255,255,0.08)"
+                                    stroke-width="1" />
+                                <circle cx="100" cy="60" r="15" fill="rgba(255,255,255,0.05)" />
+                                <path d="M60 90 L100 20 L140 90 Z" fill="none" stroke="rgba(255,255,255,0.1)"
+                                    stroke-width="1" />
+                                <rect x="20" y="100" width="30" height="8" rx="2" fill="rgba(255,255,255,0.08)" />
+                                <rect x="150" y="100" width="30" height="8" rx="2" fill="rgba(255,255,255,0.08)" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-number">02</span>
+                        <span class="project-tags">Videobearbeitung · Motion Design</span>
+                    </div>
+                    <h3 class="project-title">Frameshift — Kurzfilm-Produktion</h3>
+                    <p class="project-desc">Konzept, Schnitt und Postproduktion eines 3-minütigen Kurzfilms für ein
+                        Hochschulprojekt. Storytelling trifft auf visuelle Ästhetik.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card reveal-up" data-cursor-text="Ansehen">
+                <div class="project-img-wrapper">
+                    <div class="project-img"
+                        style="background: linear-gradient(135deg, #0c0c0c 0%, #333333 50%, #1a1a1a 100%);">
+                        <div class="project-img-overlay">
+                            <span class="project-view">Ansehen ↗</span>
+                        </div>
+                        <div class="project-placeholder-visual">
+                            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="30" y="25" width="55" height="70" rx="3" fill="none"
+                                    stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                                <rect x="40" y="35" width="35" height="10" rx="2" fill="rgba(255,255,255,0.08)" />
+                                <rect x="40" y="50" width="35" height="6" rx="1" fill="rgba(255,255,255,0.05)" />
+                                <rect x="40" y="60" width="25" height="6" rx="1" fill="rgba(255,255,255,0.05)" />
+                                <rect x="40" y="75" width="35" height="10" rx="2" fill="rgba(255,255,255,0.1)" />
+                                <rect x="115" y="25" width="55" height="70" rx="3" fill="none"
+                                    stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                <rect x="125" y="35" width="35" height="10" rx="2" fill="rgba(255,255,255,0.06)" />
+                                <rect x="125" y="50" width="35" height="6" rx="1" fill="rgba(255,255,255,0.04)" />
+                                <rect x="125" y="60" width="25" height="6" rx="1" fill="rgba(255,255,255,0.04)" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-number">03</span>
+                        <span class="project-tags">Design · Figma · Branding</span>
+                    </div>
+                    <h3 class="project-title">NōVA — Brand Identity Konzept</h3>
+                    <p class="project-desc">Markenentwicklung für ein fiktives Streetwear-Label. Vom Logo bis zur
+                        Social-Media-Kampagne — alles aus einer Hand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="section-header">
+            <span class="section-label reveal-up">03 — Werkzeuge & Fähigkeiten</span>
+            <h2 class="section-title reveal-up">Skills & Tools</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-item reveal-up">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="1.5" />
+                        <circle cx="24" cy="20" r="6" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M14 38c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="currentColor"
+                            stroke-width="1.5" />
+                    </svg>
+                </div>
+                <h3 class="skill-name">Design</h3>
+                <p class="skill-desc">Visuelles Gespür für Layout, Typografie und Farbe. Von Wireframes bis zum fertigen
+                    Design.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 12l16 12L8 36V12z" stroke="currentColor" stroke-width="1.5"
+                            stroke-linejoin="round" />
+                        <path d="M28 20h12M28 28h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                </div>
+                <h3 class="skill-name">JavaScript</h3>
+                <p class="skill-desc">Interaktive Webanwendungen mit modernem JavaScript — DOM-Manipulation, APIs und
+                    mehr.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 70%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="8" y="8" width="32" height="24" rx="2" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M16 36h16M24 32v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                        <path d="M18 18l-4 4 4 4M30 18l4 4-4 4" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h3 class="skill-name">HTML & CSS</h3>
+                <p class="skill-desc">Semantisches Markup, responsive Layouts und moderne CSS-Techniken für
+                    pixel-perfekte Ergebnisse.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item reveal-up">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 14l18-8 18 8v20l-18 8-18-8V14z" stroke="currentColor" stroke-width="1.5"
+                            stroke-linejoin="round" />
+                        <path d="M6 14l18 8 18-8M24 22v20" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                </div>
+                <h3 class="skill-name">Videobearbeitung</h3>
+                <p class="skill-desc">Schnitt, Color Grading und Motion Graphics — vom Rohmaterial zum fertigen Film.
+                </p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--fill-width: 75%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tools-marquee reveal-up">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="tool-tag">Figma</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">JavaScript</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">HTML/CSS</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Premiere Pro</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Photoshop</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">After Effects</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Canva</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">VS Code</span>
+                    <span class="tool-separator">◆</span>
+                </div>
+                <div class="marquee-content" aria-hidden="true">
+                    <span class="tool-tag">Figma</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">JavaScript</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">HTML/CSS</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Premiere Pro</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Photoshop</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">After Effects</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">Canva</span>
+                    <span class="tool-separator">◆</span>
+                    <span class="tool-tag">VS Code</span>
+                    <span class="tool-separator">◆</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="ueber-mich">
+        <div class="section-header">
+            <span class="section-label reveal-up">04 — Über Mich</span>
+            <h2 class="section-title reveal-up">Jason Chan</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-left">
+                <div class="about-img reveal-up">
+                    <div class="img-wrapper">
+                        <img src="../img/Bild Jason (2).jpg" alt="Jason Chan Portrait">
+                    </div>
+                </div>
+                <div class="about-facts reveal-up">
+                    <div class="fact">
+                        <span class="fact-label">Studiengang</span>
+                        <span class="fact-value">BVG — THWS</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-label">Standort</span>
+                        <span class="fact-value">Kitzingen</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-label">Fokus</span>
+                        <span class="fact-value">Design & Development</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right">
+                <div class="about-text reveal-up">
+                    <p>
+                        Ich bin Jason — Student an der THWS im Studiengang BVG und leidenschaftlicher
+                        Gestalter digitaler Welten. Meine Reise begann mit der Neugier, wie Pixel
+                        Geschichten erzählen können, und hat mich zu einem Punkt geführt, an dem
+                        Design und Code für mich keine getrennten Disziplinen mehr sind.
+                    </p>
+                    <p>
+                        Was mich antreibt? Die Schnittstelle zwischen Ästhetik und Funktionalität.
+                        Ich glaube daran, dass gutes Design nicht nur schön aussehen muss, sondern
+                        sich auch richtig anfühlen soll. Ob Webentwicklung, Videobearbeitung oder
+                        Brand Identity — ich bringe Ideen zum Leben.
+                    </p>
+                    <p>
+                        Aktuell bin ich auf der Suche nach spannenden Projekten und Praktika,
+                        in denen ich mein kreatives Potenzial voll entfalten kann. Lass uns
+                        etwas Großartiges zusammen erschaffen.
+                    </p>
+                </div>
+                <div class="about-cta reveal-up">
+                    <a href="#kontakt" class="btn-primary">
+                        <span class="btn-text">Kontakt aufnehmen</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="kontakt">
+        <div class="contact-inner">
+            <div class="contact-heading">
+                <span class="section-label reveal-up">05 — Schreib mir</span>
+                <h2 class="contact-title reveal-up">Lass uns<br>zusammen&shy;arbeiten<span class="accent-dot">.</span>
+                </h2>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper reveal-up">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Dein Name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">E-Mail</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="deine@email.de"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Nachricht</label>
+                            <textarea id="message" name="message" class="form-input form-textarea"
+                                placeholder="Was hast du vor?" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-submit">
+                            <span class="btn-text">Nachricht senden</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info reveal-up">
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">E-Mail</span>
+                        <a href="mailto:jason.chan@gmail.com" class="contact-info-value">jason.chan@gmail.com</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">Standort</span>
+                        <span class="contact-info-value">Kitzingen, Deutschland</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label">Social</span>
+                        <a href="https://instagram.com" target="_blank" class="contact-info-value">Instagram ↗</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <div class="cube-container cube-container-sm">
+                        <div class="cube">
+                            <div class="cube-face cube-front">J.C</div>
+                            <div class="cube-face cube-back">J.C</div>
+                            <div class="cube-face cube-right">J.C</div>
+                            <div class="cube-face cube-left">J.C</div>
+                            <div class="cube-face cube-top">J.C</div>
+                            <div class="cube-face cube-bottom">J.C</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Start</a>
+                    <a href="#projekte">Projekte</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#ueber-mich">Über Mich</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Jason Chan. Alle Rechte vorbehalten.</span>
+                <span>Gestaltet mit Leidenschaft & Code</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== CUSTOM CURSOR =====
+        const cursor = document.getElementById('cursor');
+        const cursorFollower = document.getElementById('cursor-follower');
+        let mouseX = 0, mouseY = 0;
+        let followerX = 0, followerY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            cursor.style.left = mouseX + 'px';
+            cursor.style.top = mouseY + 'px';
+        });
+
+        function animateCursor() {
+            followerX += (mouseX - followerX) * 0.12;
+            followerY += (mouseY - followerY) * 0.12;
+            cursorFollower.style.left = followerX + 'px';
+            cursorFollower.style.top = followerY + 'px';
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        // Cursor hover effects
+        document.querySelectorAll('a, button, .project-card, .nav-menu-btn').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.classList.add('cursor-hover');
+                cursorFollower.classList.add('cursor-hover');
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.classList.remove('cursor-hover');
+                cursorFollower.classList.remove('cursor-hover');
+            });
+        });
+
+        // ===== PRELOADER =====
+        const preloader = document.getElementById('preloader');
+        const preloaderProgress = document.getElementById('preloader-progress');
+        const preloaderPercent = document.getElementById('preloader-percent');
+        let loadProgress = 0;
+
+        function animatePreloader() {
+            if (loadProgress < 100) {
+                loadProgress += Math.random() * 15 + 5;
+                if (loadProgress > 100) loadProgress = 100;
+                preloaderProgress.style.width = loadProgress + '%';
+                preloaderPercent.textContent = Math.round(loadProgress) + '%';
+                setTimeout(animatePreloader, 100 + Math.random() * 200);
+            } else {
+                setTimeout(() => {
+                    preloader.classList.add('preloader-done');
+                    document.body.classList.add('loaded');
+                    triggerHeroAnimations();
+                }, 400);
+            }
+        }
+
+        window.addEventListener('load', () => {
+            setTimeout(animatePreloader, 300);
+        });
+
+        // ===== HERO ANIMATIONS =====
+        function triggerHeroAnimations() {
+            const heroElements = document.querySelectorAll('.hero .reveal-up');
+            heroElements.forEach((el, i) => {
+                setTimeout(() => {
+                    el.classList.add('revealed');
+                }, i * 150);
+            });
+        }
+
+        // ===== MENU =====
+        const menuBtn = document.getElementById('menu-btn');
+        const menuOverlay = document.getElementById('menu-overlay');
+        let menuOpen = false;
+
+        menuBtn.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            menuBtn.classList.toggle('menu-open', menuOpen);
+            menuOverlay.classList.toggle('active', menuOpen);
+            document.body.classList.toggle('no-scroll', menuOpen);
+        });
+
+        document.querySelectorAll('.menu-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuOpen = false;
+                menuBtn.classList.remove('menu-open');
+                menuOverlay.classList.remove('active');
+                document.body.classList.remove('no-scroll');
+            });
+        });
+
+        // ===== SCROLL ANIMATIONS =====
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px 0px -80px 0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-up').forEach(el => {
+            if (!el.closest('.hero')) {
+                observer.observe(el);
+            }
+        });
+
+        // ===== SKILL BAR ANIMATION =====
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('skill-animated');
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll('.skill-bar').forEach(bar => {
+            skillObserver.observe(bar);
+        });
+
+        // ===== NAV SCROLL EFFECT =====
+        let lastScroll = 0;
+        const nav = document.getElementById('nav');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.scrollY;
+            if (currentScroll > 100) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+            if (currentScroll > lastScroll && currentScroll > 400) {
+                nav.classList.add('nav-hidden');
+            } else {
+                nav.classList.remove('nav-hidden');
+            }
+            lastScroll = currentScroll;
+        });
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // ===== CONTACT FORM =====
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const btn = this.querySelector('.btn-submit');
+            btn.innerHTML = '<span class="btn-text">Gesendet ✓</span>';
+            btn.classList.add('btn-success');
+            setTimeout(() => {
+                btn.innerHTML = '<span class="btn-text">Nachricht senden</span><span class="btn-arrow">→</span>';
+                btn.classList.remove('btn-success');
+                this.reset();
+            }, 3000);
+        });
+
+        // ===== PARALLAX ON ABOUT IMAGE =====
+        window.addEventListener('scroll', () => {
+            const aboutImg = document.querySelector('.about-teaser-img .img-wrapper');
+            if (aboutImg) {
+                const rect = aboutImg.getBoundingClientRect();
+                const scrollPercent = rect.top / window.innerHeight;
+                if (scrollPercent < 1 && scrollPercent > -1) {
+                    aboutImg.style.transform = `translateY(${scrollPercent * 30}px)`;
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>
